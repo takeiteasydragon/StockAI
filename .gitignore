@@ -72,3 +72,10 @@ coverage.xml
 .mypy_cache/
 
 _trash/
+
+# Daily portfolio reports (generated, not tracked)
+daily-reports/
+
+.gog-toolkit/
+
+CLAUDE.md
